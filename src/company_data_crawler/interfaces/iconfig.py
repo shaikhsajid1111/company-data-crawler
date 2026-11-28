@@ -37,7 +37,7 @@ class IQuery(BaseModel):
     stock_ticket: str = Field(default="")
 
     @model_validator(mode="after")
-    def check_at_least_one(self):
+    def check_at_least_one(self) -> "ICrawlerConfig":
         """Reject queries where every field is empty.
 
         Returns:
