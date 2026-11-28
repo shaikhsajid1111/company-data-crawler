@@ -1,0 +1,25 @@
+site_name: company-data-crawler
+site_url: https://shaikhsajid1111.github.io/company-data-crawler/
+repo_url: https://github.com/shaikhsajid1111/company-data-crawler
+repo_name: shaikhsajid1111/company-data-crawler
+
+theme:
+  name: material
+  features:
+    - content.code.copy
+    - navigation.sections
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          options:
+            paths: [src]
+
+nav:
+  - Home: index.md
+  - Usage & Storage: usage.md
+  - Data Models: models.md
+  - Adding a Source: adding-sources.md
+  - API Reference: api.md
